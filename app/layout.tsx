@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "clone-tabnews-ia",
-  description: "TabNews clone",
+  title: 'clone-tabnews-ia',
+  description: 'TabNews clone',
 };
 
 export default function RootLayout({

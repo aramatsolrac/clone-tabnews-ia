@@ -4,7 +4,8 @@ import { ConfettiWrapper, ContentCountDisplay } from './components/DynamicCompon
 // Static content hoisted outside component (rendering-hoist-jsx)
 const STATIC_CONTENT = {
   title: 'Under Construction',
-  description: 'We are currently rebuilding TabNews—a space on the internet for those who work in technology and need to consume content with concrete value.',
+  description:
+    'We are currently rebuilding TabNews—a space on the internet for those who work in technology and need to consume content with concrete value.',
   ctaText: 'Visit the official TabNews website →',
   ctaHref: 'https://www.tabnews.com.br',
   // Fallback content count - updated periodically or fetched client-side

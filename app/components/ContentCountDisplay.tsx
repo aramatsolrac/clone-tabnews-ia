@@ -17,9 +17,12 @@ export default function ContentCountDisplay({ fallbackCount }: ContentCountDispl
     async function fetchContentCount() {
       try {
         // Fetch first page to get Link header with last page info
-        const response = await fetch('https://www.tabnews.com.br/api/v1/contents?strategy=new&page=1&per_page=30', {
-          cache: 'no-store',
-        });
+        const response = await fetch(
+          'https://www.tabnews.com.br/api/v1/contents?strategy=new&page=1&per_page=30',
+          {
+            cache: 'no-store',
+          }
+        );
 
         const linkHeader = response.headers.get('link');
         if (!linkHeader) {
